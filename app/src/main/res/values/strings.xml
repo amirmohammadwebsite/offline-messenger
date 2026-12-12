@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">پیام‌رسان آفلاین</string>
+    <string name="app_name_en">Offline Messenger</string>
+
+    <!-- عمومی -->
+    <string name="ok">باشه</string>
+    <string name="cancel">انصراف</string>
+    <string name="save">ذخیره</string>
+    <string name="delete">حذف</string>
+    <string name="close">بستن</string>
+    <string name="confirm">تأیید</string>
+    <string name="retry">تلاش دوباره</string>
+    <string name="search">جست‌وجو</string>
+    <string name="settings">تنظیمات</string>
+    <string name="back">بازگشت</string>
+    <string name="send">ارسال</string>
+    <string name="copy">کپی</string>
+    <string name="unknown">نامشخص</string>
+    <string name="yes">بله</string>
+    <string name="no">خیر</string>
+
+    <!-- ناوبری -->
+    <string name="nav_chats">گفت‌وگوها</string>
+    <string name="nav_nearby">دستگاه‌های اطراف</string>
+    <string name="nav_connections">اتصال‌ها</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <!-- وضعیت اتصال -->
+    <string name="status_online">آنلاین</string>
+    <string name="status_offline">آفلاین</string>
+    <string name="status_connecting">در حال اتصال…</string>
+    <string name="status_discovering">در حال جست‌وجو…</string>
+    <string name="status_connected">متصل</string>
+    <string name="status_disconnected">قطع شده</string>
+    <string name="status_waiting">در انتظار تأیید</string>
+
+    <!-- روش اتصال -->
+    <string name="transport_wifi_lan">وای‌فای محلی</string>
+    <string name="transport_wifi_direct">وای‌فای دایرکت</string>
+    <string name="transport_bluetooth">بلوتوث</string>
+    <string name="transport_hotspot">هات‌اسپات</string>
+    <string name="transport_unknown">نامشخص</string>
+
+    <!-- پیام -->
+    <string name="message_status_pending">در صف ارسال</string>
+    <string name="message_status_sent">ارسال‌شده</string>
+    <string name="message_status_delivered">تحویل‌شده</string>
+    <string name="message_status_read">خوانده‌شده</string>
+    <string name="message_status_failed">ناموفق</string>
+    <string name="no_messages">هنوز پیامی ندارید</string>
+    <string name="type_message">پیام خود را بنویسید…</string>
+    <string name="last_seen">آخرین مشاهده: %1$s</string>
+    <string name="never_seen">هرگز دیده نشده</string>
+    <string name="delete_message">حذف پیام</string>
+    <string name="delete_chat">پاک‌کردن گفت‌وگو</string>
+    <string name="delete_chat_confirm">همه پیام‌های این گفت‌وگو حذف شوند؟</string>
+
+    <!-- دستگاه‌ها -->
+    <string name="nearby_title">دستگاه‌های اطراف</string>
+    <string name="no_devices">دستگاهی پیدا نشد</string>
+    <string name="no_devices_hint">مطمئن شوید هر دو دستگاه پیام‌رسان را باز کرده‌اند و به یک شبکه وای‌فای/هات‌اسپات متصل هستند، یا بلوتوث روشن است.</string>
+    <string name="scan">جست‌وجو</string>
+    <string name="stop_scan">توقف جست‌وجو</string>
+    <string name="connect">اتصال</string>
+    <string name="disconnect">قطع اتصال</string>
+    <string name="pair_request_title">درخواست اتصال</string>
+    <string name="pair_request_body">دستگاه «%1$s» می‌خواهد به شما متصل شود. آیا اجازه می‌دهید؟</string>
+    <string name="accept">پذیرفتن</string>
+    <string name="reject">رد کردن</string>
+    <string name="trust_device">اعتماد به این دستگاه</string>
+    <string name="untrust_device">لغو اعتماد</string>
+    <string name="trusted_devices">دستگاه‌های مورد اعتماد</string>
+    <string name="no_trusted_devices">دستگاه مورد اعتمادی ثبت نشده است.</string>
+
+    <!-- فایل -->
+    <string name="send_file">ارسال فایل</string>
+    <string name="file_transfer">انتقال فایل</string>
+    <string name="file_sending">در حال ارسال…</string>
+    <string name="file_receiving">در حال دریافت…</string>
+    <string name="file_completed">تکمیل شد</string>
+    <string name="file_failed">ناموفق</string>
+    <string name="file_canceled">لغو شد</string>
+    <string name="file_size">حجم: %1$s</string>
+    <string name="file_progress">%1$d%%</string>
+
+    <!-- تنظیمات/امنیت -->
+    <string name="display_name">نام نمایشی شما</string>
+    <string name="display_name_hint">این نام برای دستگاه‌های اطراف نمایش داده می‌شود</string>
+    <string name="security_privacy">امنیت و حریم خصوصی</string>
+    <string name="connection_guide">راهنمای اتصال بدون اینترنت</string>
+    <string name="about_security">امنیت</string>
+    <string name="fingerprint_label">اثر انگشت هویت دستگاه شما</string>
+    <string name="relay_enabled">بازپخش پیام برای دستگاه‌های مورد اعتماد (مش)</string>
+    <string name="relay_enabled_desc">اگر فعال باشد، این دستگاه می‌تواند پیام‌های رمزنگاری‌شده را بین دستگاه‌های مورد اعتماد منتقل کند.</string>
+    <string name="delete_all_data">حذف همه داده‌های محلی</string>
+    <string name="delete_all_data_confirm">همه پیام‌ها، دستگاه‌های مورد اعتماد و کلیدها حذف می‌شوند. ادامه می‌دهید؟</string>
+    <string name="notifications_enabled">اعلان دریافت پیام</string>
+
+    <!-- راهنما -->
+    <string name="guide_title">راهنمای اتصال بدون اینترنت</string>
+    <string name="guide_body">این برنامه بدون اینترنت کار می‌کند. برای اتصال دو گوشی:\n\n۱) وای‌فای مشترک: هر دو گوشی را به یک مودم/روتر وای‌فای وصل کنید (نیازی به اینترنت نیست). سپس در بخش «دستگاه‌های اطراف» جست‌وجو را بزنید.\n\n۲) هات‌اسپات: یکی از گوشی‌ها هات‌اسپات را روشن کند و گوشی دیگر به آن وصل شود. بعد در برنامه جست‌وجو کنید.\n\n۳) وای‌فای دایرکت: در بخش اتصال‌ها، وای‌فای دایرکت را فعال کنید و دستگاه مقابل را انتخاب کنید. این روش در برخی گوشی‌ها نیاز به تأیید دارد.\n\n۴) بلوتوث: بلوتوث هر دو گوشی را روشن کنید و از بخش دستگاه‌های اطراف روش بلوتوث را انتخاب کنید.\n\nنکته: برنامه هرگز بدون اجازه شما هات‌اسپات را روشن نمی‌کند. برای جست‌وجوی دستگاه‌ها ممکن است مجوز موقعیت/دستگاه‌های نزدیک لازم باشد.</string>
+
+    <!-- اعلان سرویس -->
+    <string name="notif_channel_connection">اتصال فعال</string>
+    <string name="notif_channel_messages">پیام‌های جدید</string>
+    <string name="notif_service_running">پیام‌رسان آفلاین فعال است</string>
+    <string name="notif_service_detail">آماده دریافت پیام از دستگاه‌های اطراف</string>
+    <string name="notif_new_message">پیام جدید</string>
+    <string name="notif_new_message_from">پیام جدید از %1$s</string>
+
+    <!-- خطاها -->
+    <string name="error_permission_denied">مجوز لازم داده نشد. بدون این مجوز برخی قابلیت‌ها کار نمی‌کنند.</string>
+    <string name="error_bluetooth_unavailable">بلوتوث در این دستگاه در دسترس نیست.</string>
+    <string name="error_wifi_unavailable">وای‌فای در این دستگاه در دسترس نیست.</string>
+    <string name="error_connection_failed">اتصال برقرار نشد</string>
+    <string name="error_send_failed">ارسال پیام ناموفق بود</string>
+</resources>
